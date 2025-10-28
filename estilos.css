@@ -1,0 +1,40 @@
+/* Fondo general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Centrado con Grid */
+.wrapper {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+/* Recuadro turquesa más grande */
+.turquoise-box {
+  background-color: #4db1a8;
+  width: 50vw;
+  height: 90vh;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Caja negra más pequeña */
+.message-box {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5%;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 1.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 300px;
+}
